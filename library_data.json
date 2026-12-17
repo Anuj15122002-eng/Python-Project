@@ -1,0 +1,30 @@
+{
+  "books": [
+    {
+      "book_id": "B01",
+      "title": "The Hobbit",
+      "author": "J. R. R. Tolkien"
+    },
+    {
+      "book_id": "B02",
+      "title": "Matilda",
+      "author": "Roald Dahl"
+    },
+    {
+      "book_id": "B03",
+      "title": "A Wrinkle in Time",
+      "author": "Madeleine L'Engle"
+    }
+  ],
+  "members": [
+    {
+      "member_id": "M01",
+      "name": "Asha Rao"
+    },
+    {
+      "member_id": "M02",
+      "name": "Ravi Shah"
+    }
+  ],
+  "loans": []
+}
