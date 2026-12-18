@@ -60,3 +60,7 @@ The program saves changes to `library_data.json`, so new books, members and acti
 ## A note about the project
 
 This is a small terminal-based project rather than a full library system. It is designed around one local data file and does not include features such as staff accounts, fines or a history of returned books.
+
+## Contributions
+
+ANUJ
